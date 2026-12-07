@@ -1,0 +1,32 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 103904 entries, 0 to 103903
+Data columns (total 25 columns):
+ #   Column                             Non-Null Count   Dtype  
+---  ------                             --------------   -----  
+ 0   Unnamed: 0                         103904 non-null  int64  
+ 1   id                                 103904 non-null  int64  
+ 2   Gender                             103904 non-null  str    
+ 3   Customer Type                      103904 non-null  str    
+ 4   Age                                103904 non-null  int64  
+ 5   Type of Travel                     103904 non-null  str    
+ 6   Class                              103904 non-null  str    
+ 7   Flight Distance                    103904 non-null  int64  
+ 8   Inflight wifi service              103904 non-null  int64  
+ 9   Departure/Arrival time convenient  103904 non-null  int64  
+ 10  Ease of Online booking             103904 non-null  int64  
+ 11  Gate location                      103904 non-null  int64  
+ 12  Food and drink                     103904 non-null  int64  
+ 13  Online boarding                    103904 non-null  int64  
+ 14  Seat comfort                       103904 non-null  int64  
+ 15  Inflight entertainment             103904 non-null  int64  
+ 16  On-board service                   103904 non-null  int64  
+ 17  Leg room service                   103904 non-null  int64  
+ 18  Baggage handling                   103904 non-null  int64  
+ 19  Checkin service                    103904 non-null  int64  
+ 20  Inflight service                   103904 non-null  int64  
+ 21  Cleanliness                        103904 non-null  int64  
+ 22  Departure Delay in Minutes         103904 non-null  int64  
+ 23  Arrival Delay in Minutes           103594 non-null  float64
+ 24  satisfaction                       103904 non-null  str    
+dtypes: float64(1), int64(19), str(5)
+memory usage: 25.5 MB

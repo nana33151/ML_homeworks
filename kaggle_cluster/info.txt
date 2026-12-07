@@ -1,0 +1,60 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 534601 entries, 0 to 534600
+Data columns (total 53 columns):
+ #   Column             Non-Null Count   Dtype  
+---  ------             --------------   -----  
+ 0   timestamp          534601 non-null  float64
+ 1   handTemperature    530560 non-null  float64
+ 2   handAcc16_1        530560 non-null  float64
+ 3   handAcc16_2        530560 non-null  float64
+ 4   handAcc16_3        530560 non-null  float64
+ 5   handAcc6_1         530560 non-null  float64
+ 6   handAcc6_2         530560 non-null  float64
+ 7   handAcc6_3         530560 non-null  float64
+ 8   handGyro1          530560 non-null  float64
+ 9   handGyro2          530560 non-null  float64
+ 10  handGyro3          530560 non-null  float64
+ 11  handMagne1         530560 non-null  float64
+ 12  handMagne2         530560 non-null  float64
+ 13  handMagne3         530560 non-null  float64
+ 14  handOrientation1   530560 non-null  float64
+ 15  handOrientation2   530560 non-null  float64
+ 16  handOrientation3   530560 non-null  float64
+ 17  handOrientation4   530560 non-null  float64
+ 18  chestTemperature   533792 non-null  float64
+ 19  chestAcc16_1       533792 non-null  float64
+ 20  chestAcc16_2       533792 non-null  float64
+ 21  chestAcc16_3       533792 non-null  float64
+ 22  chestAcc6_1        533792 non-null  float64
+ 23  chestAcc6_2        533792 non-null  float64
+ 24  chestAcc6_3        533792 non-null  float64
+ 25  chestGyro1         533792 non-null  float64
+ 26  chestGyro2         533792 non-null  float64
+ 27  chestGyro3         533792 non-null  float64
+ 28  chestMagne1        533792 non-null  float64
+ 29  chestMagne2        533792 non-null  float64
+ 30  chestMagne3        533792 non-null  float64
+ 31  chestOrientation1  533792 non-null  float64
+ 32  chestOrientation2  533792 non-null  float64
+ 33  chestOrientation3  533792 non-null  float64
+ 34  chestOrientation4  533792 non-null  float64
+ 35  ankleTemperature   532055 non-null  float64
+ 36  ankleAcc16_1       532055 non-null  float64
+ 37  ankleAcc16_2       532055 non-null  float64
+ 38  ankleAcc16_3       532055 non-null  float64
+ 39  ankleAcc6_1        532055 non-null  float64
+ 40  ankleAcc6_2        532055 non-null  float64
+ 41  ankleAcc6_3        532055 non-null  float64
+ 42  ankleGyro1         532055 non-null  float64
+ 43  ankleGyro2         532055 non-null  float64
+ 44  ankleGyro3         532055 non-null  float64
+ 45  ankleMagne1        532055 non-null  float64
+ 46  ankleMagne2        532055 non-null  float64
+ 47  ankleMagne3        532055 non-null  float64
+ 48  ankleOrientation1  532055 non-null  float64
+ 49  ankleOrientation2  532055 non-null  float64
+ 50  ankleOrientation3  532055 non-null  float64
+ 51  ankleOrientation4  532055 non-null  float64
+ 52  subject_id         534601 non-null  int64  
+dtypes: float64(52), int64(1)
+memory usage: 216.2 MB

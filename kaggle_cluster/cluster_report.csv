@@ -1,0 +1,15 @@
+activityID,subject_coverage,n_windows,n_subjects,is_core
+2,1.0,56326,8,True
+4,1.0,9107,8,True
+6,1.0,103820,8,True
+5,1.0,93702,8,True
+12,1.0,6129,8,True
+10,1.0,60647,8,True
+7,0.875,12277,7,True
+1,0.875,74232,7,True
+3,0.75,38568,6,False
+8,0.625,23109,5,False
+9,0.25,14089,2,False
+11,0.125,8394,1,False
+13,0.125,2083,1,False
+14,0.125,5483,1,False
